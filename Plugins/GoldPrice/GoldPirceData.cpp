@@ -24,7 +24,7 @@ void getV() {
         else {
             price = "0.00";
         }
-        std::this_thread::sleep_for(std::chrono::seconds(60));
+        std::this_thread::sleep_for(std::chrono::seconds(600));
     }
 }
 
